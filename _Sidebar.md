@@ -17,12 +17,10 @@
 
 **Customer**
 * [Customers](https://github.com/dev-dpoudel/apbs-gateway-wiki/wiki/Customers)
-* [Add Customer](https://github.com/dev-dpoudel/apbs-gateway-wiki/wiki/AddCustomers)
 * [Customer Details](https://github.com/dev-dpoudel/apbs-gateway-wiki/wiki/CustomerDetails) 
 
 **Business**
 * [Business](https://github.com/dev-dpoudel/apbs-gateway-wiki/wiki/Business)
-* [Add Business](https://github.com/dev-dpoudel/apbs-gateway-wiki/wiki/AddBusiness)
 * [Business Details](https://github.com/dev-dpoudel/apbs-gateway-wiki/wiki/BusinessDetails) 
 
 
