@@ -8,7 +8,7 @@ Bank Information gives in general configuration for bank. User may access Bank I
 * Change Tariff Account Information
 * Change Billing information
   
-[[images/bank_info.jpeg]]
+[[images/bank_info.png]]
 
 ### Steps to Edit Information
 

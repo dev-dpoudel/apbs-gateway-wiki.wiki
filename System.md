@@ -2,7 +2,7 @@
 
 Email and SMS tabs respectively displays currently set user email and sms notes. User may edit such notes or simply browse all available notes and email.
 
-[[images/system_info.jpeg]]
+[[images/system_info.png]]
 
 ### Steps to Edit Information
 
@@ -23,7 +23,7 @@ Note: The variables in the curly braces , examples {nam} should not be edited. U
 
 The Regulatory Policies tabs consists of mandated transaction limits as prescribed by the user. These setings must confirm to NRB policies. Admin users are solely responsible to update such information.
 
-[[images/regulation_update]]
+[[images/regulation_update.png]]
 
 To update existing information:
 * Click on the edit button
