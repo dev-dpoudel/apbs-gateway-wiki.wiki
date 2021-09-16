@@ -20,9 +20,13 @@ To browse the service request Details simply click on the browse icon in the row
 
 User can view the actual response forwared via the CBS. To view such details, click on the file icon undet the Request No. Upon successful click, user can see the response details. To hide the response details, user can again click on the same file button.
 
+[[images/transaction_cbs_details.png]]
+
 ### Transaction Details
 
 User can see transaction details related to each service details. In general, only wihdraw, deposit and transfer service will have transaction listed.
+
+[[images/transaction_lists.png]]
 
 At first glance, list of transaction may be confusing, bu note that for each transaction:
 * Amount is withdrawn from source account
