@@ -5,9 +5,13 @@ Before a user can continue administering APBS Gateway, he/she will be authentica
 ### Steps
 1. Login to the [Application Console](https://web.bank1.pnpl.com.np/)
 2. Enter assigned Username and Password
-   [[images/login.png]]
+
+[[images/login.png]]
+
 3. If validation is successful, user will be redirected to dashboard section or pre-entered url.
 4. If Validation Fails, error will be displayed.
-   [[images/login_failure.png]]
+
+[[images/login_failure.png]]
+
 ### Notes
 User Registration is primarily done by any user with proper administrative role. Since Gateway application is designed to orchestrate settings related to the APBS Gateway system, registration should be manual process i.e. user cannot request for new registration.
